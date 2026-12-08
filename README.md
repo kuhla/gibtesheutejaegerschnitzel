@@ -11,7 +11,7 @@ Die Website ist für **kostenloses GitHub Pages in einem öffentlichen Repositor
 3. Im Repository unter **Settings → Pages → Build and deployment → Source** die Option **GitHub Actions** auswählen.
 4. Unter **Actions → Speiseplaene pruefen und Website veroeffentlichen → Run workflow** den ersten Lauf starten. Weitere Änderungen auf `main` starten ihn automatisch.
 5. Nach erfolgreicher Veröffentlichung steht die Adresse unter **Settings → Pages** und beim Deployment. Üblicherweise lautet sie `https://DEIN-NAME.github.io/gibtesheutejaegerschnitzel/`.
-
+For acitivity
 Für die Veröffentlichung durch die GitHub-Kommandozeile zunächst anmelden:
 
 ```bash
